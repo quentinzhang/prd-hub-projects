@@ -1,15 +1,15 @@
 ---
-id: BUG-0001
-title: "（一句话描述问题/改进）"
-type: bug # bug | feature | improvement
-status: drafts # optional; folder location is the source of truth (drafts | pending | in-progress | blocked | in-review | done | archived)
-priority: P2 # P0 | P1 | P2 | P3
-severity: S2 # (bug only) S0 | S1 | S2 | S3
-component: ui
-owner: ""
+id: "FEAT-0006"
+title: "test-new-3"
+type: "feature" # bug | feature | improvement
+status: "archived" # # # optional; folder location is the source of truth (drafts | pending | in-progress | blocked | in-review | done | archived)
+priority: "P2" # P0 | P1 | P2 | P3
+severity: null # (bug only) S0 | S1 | S2 | S3
+component: "ui"
+owner: "codex"
 reporter: ""
-created_at: YYYY-MM-DD
-updated_at: YYYY-MM-DD
+created_at: "2026-02-08"
+updated_at: "2026-02-08"
 due_at: null
 spec: "self" # self | <path> | <url>
 related_files: []
@@ -72,3 +72,18 @@ estimate: "" # XS | S | M | L
 - Next:
 - Blockers:
 - Notes:
+
+## Autopilot
+
+### 2026-02-08
+
+- Project: `prd`
+- Card: `FEAT-0006`
+- tmux: `prd-prd-FEAT-0006`
+- Repo: `/var/www/prd`
+- Worktree: `/var/www/prd/.worktrees/prd/FEAT-0006`
+- Outcome: `blocked`
+- Summary: Blocked: FEAT-0006 has no concrete requirements to implement or validate.
+- Blockers:
+  - Acceptance Criteria is missing/placeholder; expected UI behavior is unspecified.
+  - Test Plan is missing/placeholder; no verifiable validation steps provided.

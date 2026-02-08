@@ -1,15 +1,15 @@
 ---
-id: BUG-0001
-title: "（一句话描述问题/改进）"
-type: bug # bug | feature | improvement
-status: drafts # optional; folder location is the source of truth (drafts | pending | in-progress | blocked | in-review | done | archived)
-priority: P2 # P0 | P1 | P2 | P3
-severity: S2 # (bug only) S0 | S1 | S2 | S3
-component: ui
-owner: ""
+id: "FEAT-0003"
+title: "将项目的变量统一进行配置和管理"
+type: "feature" # bug | feature | improvement
+status: "done" # optional; folder location is the source of truth (drafts | pending | in-progress | blocked | in-review | done | archived)
+priority: "P1" # P0 | P1 | P2 | P3
+severity: null # (bug only) S0 | S1 | S2 | S3
+component: "feature"
+owner: "codex"
 reporter: ""
-created_at: YYYY-MM-DD
-updated_at: YYYY-MM-DD
+created_at: "2026-02-08"
+updated_at: "2026-02-08"
 due_at: null
 spec: "self" # self | <path> | <url>
 related_files: []
@@ -19,6 +19,10 @@ estimate: "" # XS | S | M | L
 ---
 
 ## 背景 / 问题陈述
+将项目中的
+- projects(需求列表)所在的目录，默认是在根目录下，改成可配置的方式。
+- dispatch codex任务时的并发数
+- 编辑需求卡时使用的编辑器（如:vscode等）
 
 ## 影响范围
 

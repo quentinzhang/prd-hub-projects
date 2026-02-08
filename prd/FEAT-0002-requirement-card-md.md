@@ -1,15 +1,15 @@
 ---
-id: BUG-0001
-title: "（一句话描述问题/改进）"
-type: bug # bug | feature | improvement
-status: drafts # optional; folder location is the source of truth (drafts | pending | in-progress | blocked | in-review | done | archived)
-priority: P2 # P0 | P1 | P2 | P3
-severity: S2 # (bug only) S0 | S1 | S2 | S3
-component: ui
-owner: ""
+id: "FEAT-0002"
+title: "需求卡全部使用英文撰写，需更新requirement-card.md"
+type: "feature" # bug | feature | improvement
+status: "done" # # # optional; folder location is the source of truth (drafts | pending | in-progress | blocked | in-review | done | archived)
+priority: "P2" # P0 | P1 | P2 | P3
+severity: null # (bug only) S0 | S1 | S2 | S3
+component: "feature"
+owner: "codex"
 reporter: ""
-created_at: YYYY-MM-DD
-updated_at: YYYY-MM-DD
+created_at: "2026-02-07"
+updated_at: "2026-02-08"
 due_at: null
 spec: "self" # self | <path> | <url>
 related_files: []
@@ -72,3 +72,15 @@ estimate: "" # XS | S | M | L
 - Next:
 - Blockers:
 - Notes:
+
+## Autopilot
+
+### 2026-02-07
+
+- Project: `prd`
+- Card: `FEAT-0002`
+- tmux: `prd-prd-FEAT-0002`
+- Repo: `/var/www/prd`
+- Worktree: `/var/www/prd/.worktrees/prd/FEAT-0002`
+- Outcome: `in-review`
+- Summary: Converted the requirement card template to English and updated strict DoR placeholder detection to support the new English placeholders.
